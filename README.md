@@ -4,7 +4,7 @@ A small Chrome extension that saves highlighted text from any web page straight 
 
 Highlight a passage, right-click → **Save to Notion Library** (or press **Alt+Shift+S**), and it lands in your Notion inbox as a new entry. No copy-pasting, no switching tabs.
 
-<!-- Optional: add a screenshot or GIF here, e.g. ![Raada Clipper in action](docs/demo.gif) -->
+![Raada Clipper demo: a line from an op-ed is highlighted, saved with a right-click, and appears in a Notion Library database](docs/demo.gif)
 
 ## What it saves
 
